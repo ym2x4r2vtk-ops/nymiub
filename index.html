@@ -1,0 +1,115 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midtermism</title>
+    <style>
+    table{
+        width: 1600px;
+        border-collapse: collapse;
+        margin: 200px auto;
+        font-size: 20px;
+    }
+    th, td{
+        border: 2px solid gray;
+        padding: 19px;
+        font-size: 32px;
+    }
+    th{
+        background-color: rgb(255, 0, 0);
+        text-align: center;
+    }
+S
+    input[type="text"]{
+        width: 98%;
+        padding: 45px;
+        font-size: 30px;
+    }
+    input[type=radio],
+    input[type=checkbox]{
+        width: 20px;
+        height: 20px;
+    }
+
+    select{
+        width: 200px;
+        height: 50px;
+    }
+
+    textarea{
+        width: 99%;
+        height: 220px;
+        resize: none;
+        font-size: 24px;
+    }
+
+    button{
+        width: 370px;
+        height: 50px;
+        font-size: 25px;
+        font-family: "American Typewriter", serif;
+    }
+    .center{
+        text-align: center;
+    }
+    </style>
+</head>
+<body>
+
+    <form>
+        <table>
+
+            <tr>
+                <th>Name</th>
+                <th>Value</th>
+            </tr>
+
+            <tr>
+                <td>Name</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>Sex</td>
+                <td>
+                    <input type="radio" name="sex" value="male"> Male
+                    <input type="radio" name="sex" value="female"> Female
+                </td>
+            </tr>
+                <tr>
+                    <td>Eye Color</td>
+                <td>
+                    <select>
+                        <option>Green</option>
+                        <option>Blue</option>
+                        <option>Brown</option>
+                        <option>Hazel</option>
+                    </select>
+                </td>
+                </tr>
+
+                <tr>
+                    <td>Check all that apply</td>
+                    <td>
+                        <input type="checkbox"> Over 6 feet tall <br>
+                        <input type="checkbox"> Over 200 Pounds <br>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" class="center">
+                        Describe your athlethic ability:<br><br>
+                        <textarea></textarea>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" class="center">
+                        <input type="submit" value= "Enter my Information"></input>
+                    </td>
+                </tr>
+        </table>
+    </form>
+</body>
+</html>
